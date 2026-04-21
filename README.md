@@ -70,5 +70,5 @@ The **Power BI Dashboard** includes:
   
    git clone (https://github.com/meniranjan01/customer_behavior_analysis.git)
    
-   cd Data Analytics
+   
 
